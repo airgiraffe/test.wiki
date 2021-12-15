@@ -1,0 +1,4 @@
+Redguard
+Saxheel
+Altmer
+Dunmer
